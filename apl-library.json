@@ -1,0 +1,20 @@
+{
+  "name": "pyarrow",
+  "package": "pyarrow",
+  "version": "1.0.0",
+  "title": "مكتبة pyarrow — بيانات Arrow للغة APL",
+  "description": "بيانات Arrow. كلمات عربية للغة APL تلف حزمة pyarrow.",
+  "entry": "pyarrow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyarrow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyarrow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyarrow"
+}
