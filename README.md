@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pyarrow للغة APL
 
 بيانات Arrow. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyarrow`.
